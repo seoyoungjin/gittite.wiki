@@ -1,9 +1,7 @@
-# Menu Event
-
 - backend `window.emit("menu-event", "...")`
 - frontend `listen()` when mounted
+- menu disable when dialog open
 
 TODO
 
-- `unlisten()`
-- menu disable when dialog open
+- unlisten()
