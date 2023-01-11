@@ -13,11 +13,13 @@ gitui:
 commit files
  - scroll
 
-diff
- - scorll
-
 changes/history
  - 초기세 첫번째를 select
 
 pathlabel
  - tooltip
+
+Done
+----
+
+diff - scroll
