@@ -10,9 +10,6 @@ gitui:
  - get_head
  - get_head_refname
 
-commit files
- - scroll
-
 changes/history
  - 초기세 첫번째를 select
 
@@ -30,3 +27,4 @@ Done
 ----
 
 diff - scroll
+commit files - scroll : class fit or style height
