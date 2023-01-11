@@ -19,6 +19,8 @@ changes/history
 pathlabel
  - tooltip
 
+octicon
+
 diff
  - nee file
  - load full file
