@@ -10,3 +10,11 @@ gitui:
  - get_head
  - get_head_refname
 
+commit files
+ - scroll
+
+diff
+ - scorll
+
+changes/history
+ - 초기세 첫번째를 select
