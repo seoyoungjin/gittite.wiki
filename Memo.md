@@ -11,7 +11,7 @@ gitui:
  - get_head_refname
 
 changes/history
- - 초기세 첫번째를 select
+ - 초기시 첫번째를 select
 
 pathlabel
  - tooltip
@@ -19,7 +19,7 @@ pathlabel
 octicon
 
 diff
- - nee file
+ - new file은 +, - 없이 원본으로
  - load full file
  - status in stage, wtree, commit
 
