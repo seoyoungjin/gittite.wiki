@@ -18,3 +18,6 @@ diff
 
 changes/history
  - 초기세 첫번째를 select
+
+pathlabel
+ - tooltip
