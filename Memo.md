@@ -22,6 +22,7 @@ pathlabel
 diff
  - nee file
  - load full file
+ - status in stage, wtree, commit
 
 Done
 ----
