@@ -12,6 +12,7 @@ gitui:
 
 changes/history
  - 초기시 첫번째를 select
+ - changes 가 없을 경우 초기 화면
 
 octicon
 
