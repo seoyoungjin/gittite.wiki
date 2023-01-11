@@ -13,9 +13,6 @@ gitui:
 changes/history
  - 초기시 첫번째를 select
 
-pathlabel
- - tooltip
-
 octicon
 
 diff
