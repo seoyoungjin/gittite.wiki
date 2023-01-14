@@ -2,15 +2,13 @@ Reference
 
  - repo.refname_to_id("HEAD")
  - ref is_valid_name
- - is_branch, is_note, is_tag, kind
- - reference_symbolic
 
 gitui:
  - undo_last_commit()
  - get_head
  - get_head_refname
 
-changes
+changes list
  - rename / copied
 
 diff
