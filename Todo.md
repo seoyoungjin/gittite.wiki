@@ -3,6 +3,12 @@ gitui:
  - get_head
  - get_head_refname
 
+stash
+ - stash list -> human readable <-> sha
+   ```
+   stash@{0}: On master: bbb
+   ```
+
 changes list
  - rename / copied 표시
 
