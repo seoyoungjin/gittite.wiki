@@ -3,9 +3,6 @@ gitui:
  - get_head
  - get_head_refname
 
-changes list
- - rename / copied 표시
-
 diff
  - new file은 +, - 없이 원본으로
  - load full file
